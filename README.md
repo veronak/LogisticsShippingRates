@@ -18,4 +18,4 @@ All contributions undergo a code review process.
 
 Licensing:
 Contributions are licensed.
-Now click on Commit changes
+
